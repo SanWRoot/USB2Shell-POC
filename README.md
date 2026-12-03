@@ -20,7 +20,7 @@
   <h2 align="center">Linux Kernel — USB SCSI Command Duration Limits → Root Shell</h2>
 </div>
 
-## [!] Vulnerability Overview
+## Vulnerability Overview
 **CVE-2026-98232 (USB2Shell)** is a Linux kernel SCSI vulnerability in `scsi_cdl_enable()` that can cause out-of-bounds stack reads and writes.
 The flaw results from insufficient validation of length fields in SCSI `MODE SENSE` responses when processing ATA Command Duration Limits (CDL) mode pages within a 64-byte stack buffer.
 A malicious USB storage device advertising ATA and CDL support may trigger the vulnerability during automatic device enumeration, without requiring user interaction or filesystem mounting.
@@ -84,7 +84,7 @@ A malicious USB storage device advertising ATA and CDL support may trigger the v
 
 ---
 
-## [<>] Complete Parameter List
+## Complete Parameter List
 
 ### exploit.py (Full Framework)
 
@@ -128,7 +128,7 @@ A malicious USB storage device advertising ATA and CDL support may trigger the v
 
 ---
 
-## [+] Usage Examples
+## Usage Examples
 
 ```bash
 # Read-only audit: kernel version, vulnerable status, usb-storage presence, authorized_default
