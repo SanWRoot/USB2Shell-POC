@@ -18,10 +18,8 @@
 </div>
 
   <br><br>
-
   <h2 align="center">Linux Kernel — USB SCSI Command Duration Limits → Root Shell</h2>
 </div>
-
 
 ## [!] Vulnerability Overview
 **CVE-2026-98232 (USB2Shell)** is a Linux kernel SCSI vulnerability in `scsi_cdl_enable()` that can cause out-of-bounds stack reads and writes.
