@@ -1,23 +1,16 @@
 # USB2Shell — CVE-2026-98232
 
 <div align="center">
-  <p>
-    <a href="https://www.python.org/">
-      <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.8+">
-    </a>
-    <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-98232">
-      <img src="https://img.shields.io/badge/CVE--2026--98232-HIGH-red?style=for-the-badge" alt="CVE-2026-98232">
-    </a>
-    <img src="https://img.shields.io/badge/CVSS_v3.1-8.4-red?style=for-the-badge" alt="CVSS 3.1">
-  </p>
 
-  <p>
-    <img src="https://img.shields.io/badge/Linux_Kernel-SCSI_CDL-gold?style=for-the-badge&logo=linux&logoColor=white" alt="Linux Kernel SCSI CDL">
-    <img src="https://img.shields.io/badge/USB-Hardware_Attack-gold?style=for-the-badge&logo=usb&logoColor=white" alt="USB Hardware Attack">
-  </p>
-</div>
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![CVE](https://img.shields.io/badge/CVE--2026--98232-HIGH-red?style=for-the-badge)](https://nvd.nist.gov/vuln/detail/CVE-2026-98232)
+[![CVSS v3.1](https://img.shields.io/badge/CVSS%20v3.1-8.4-red?style=for-the-badge)]()
 
-  <h2 align="center">Linux Kernel — USB SCSI Command Duration Limits → Root Shell</h2>
+[![Linux Kernel](https://img.shields.io/badge/Linux_Kernel-SCSI_CDL-gold?style=for-the-badge&logo=linux&logoColor=white)]()
+[![USB](https://img.shields.io/badge/USB-Hardware_Attack-gold?style=for-the-badge&logo=usb&logoColor=white)]()
+
+<h2>Linux Kernel — USB SCSI Command Duration Limits → Root Shell</h2>
+
 </div>
 
 ## Vulnerability Overview
