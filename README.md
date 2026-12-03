@@ -40,15 +40,15 @@ A malicious USB storage device advertising ATA and CDL support may trigger the v
 
 | Attribute | Value |
 | :--- | :--- |
-| [+] **Public Disclosure** | 30 November 2026 (Drivesec) [reference:9] |
-| [+] **CVE Assigned** | October 2026 [reference:10] |
-| [+] **Upstream Fix** | September 2026 [reference:11] |
-| [+] **CVSS Score** | 8.4 (HIGH) [reference:12] |
-| [+] **Codename** | USB2Shell |
-| [+] **Introduced In** | Linux 6.5 (CDL feature) [reference:13][reference:14] |
-| [+] **Fixed Versions** | 6.1.190+, 6.6.158+, 6.12.112+, 6.18.54+, 7.2.8+ (per stable branches) [reference:15][reference:16] |
-| [+] **Authentication** | Physical USB port access only |
-| [+] **Impact** | Kernel memory disclosure → root code execution → persistence |
+| **Public Disclosure** | 30 November 2026 (Drivesec) [reference:9] |
+| **CVE Assigned** | October 2026 [reference:10] |
+| **Upstream Fix** | September 2026 [reference:11] |
+| **CVSS Score** | 8.4 (HIGH) [reference:12] |
+| **Codename** | USB2Shell |
+| **Introduced In** | Linux 6.5 (CDL feature) [reference:13][reference:14] |
+| **Fixed Versions** | 6.1.190+, 6.6.158+, 6.12.112+, 6.18.54+, 7.2.8+ (per stable branches) [reference:15][reference:16] |
+| **Authentication** | Physical USB port access only |
+| **Impact** | Kernel memory disclosure → root code execution → persistence |
 
 ---
 
@@ -62,24 +62,24 @@ A malicious USB storage device advertising ATA and CDL support may trigger the v
 | Feature | `exploit.py` (Full Framework) | `checker.py` (Minimal) |
 |---------|:-----------------------------:|:--------------------------:|
 | Modes | safecheck / detect / exploit / persist / mass | exploit + auto-cleanup |
-| Kernel version check (`safecheck.py`) | [+] Yes | [+] Yes |
-| USB storage driver detection | [+] Yes | [+] Yes |
-| `authorized_default` audit | [+] Yes | [+] Yes |
-| KASLR leak via gadget (`--detect`) | [+] Yes | [+] Yes |
-| Full ROP chain (`--exploit`) | [+] Yes | [+] Yes (forced) |
-| Retry logic | [+] `--retry` | [+] fixed 10 |
-| Persistence modules | [+] systemd, ssh_key, cron, suid, dns_tunnel | [-] No |
-| Anti-forensics modules | [+] log_wipe, artifact_cleanup, dmesg_scrub, history_clean, timestomp | [+] log_wipe, artifact_cleanup, dmesg_scrub |
-| Mass scanning (`--mass`) | [+] `ThreadPoolExecutor` | [-] No |
-| JSON output (`-o`) | [+] Yes | [-] No |
-| Log file | [+] `usb2shell.log` (rotating) | [-] No |
-| Verbose / quiet | [+] `-v` / `-q` | [-] Quiet only |
-| Banner | [+] Full color | [+] Full color |
-| Custom gadget binary | [+] `--gadget-bin` | [+] `--gadget-bin` |
-| UDC override | [+] `--udc` | [+] `--udc` |
-| Offsets JSON | [+] `--offsets` | [+] `--offsets` |
-| Root required | [+] Yes (`/dev/raw-gadget`) | [+] Yes |
-| Python version | [+] 3.9+ | [+] 3.9+ |
+| Kernel version check (`safecheck.py`) | Yes | Yes |
+| USB storage driver detection | Yes | Yes |
+| `authorized_default` audit | Yes | Yes |
+| KASLR leak via gadget (`--detect`) | Yes | Yes |
+| Full ROP chain (`--exploit`) | Yes | Yes (forced) |
+| Retry logic | `--retry` | fixed 10 |
+| Persistence modules | systemd, ssh_key, cron, suid, dns_tunnel | [-] No |
+| Anti-forensics modules | log_wipe, artifact_cleanup, dmesg_scrub, history_clean, timestomp | log_wipe, artifact_cleanup, dmesg_scrub |
+| Mass scanning (`--mass`) | `ThreadPoolExecutor` | [-] No |
+| JSON output (`-o`) | Yes | [-] No |
+| Log file | `usb2shell.log` (rotating) | [-] No |
+| Verbose / quiet | `-v` / `-q` | [-] Quiet only |
+| Banner | Full color | Full color |
+| Custom gadget binary | `--gadget-bin` | `--gadget-bin` |
+| UDC override | `--udc` | `--udc` |
+| Offsets JSON | `--offsets` | `--offsets` |
+| Root required | Yes (`/dev/raw-gadget`) | Yes |
+| Python version | 3.9+ | 3.9+ |
 | Primary use case | Full engagement: exploit + persist + clean | One-shot root + clean |
 
 ---
