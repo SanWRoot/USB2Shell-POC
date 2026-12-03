@@ -1,0 +1,26 @@
+import argparse
+
+def parse_args():
+    parser = argparse.ArgumentParser(description="usb2shell", add_help=False)
+    mode_group = parser.add_mutually_exclusive_group()
+    mode_group.add_argument("--safecheck", action="store_true", help="detect only")
+    mode_group.add_argument("--detect", action="store_true", help="detect and estimate kaslr")
+    mode_group.add_argument("--exploit", action="store_true", help="run full chain")
+    mode_group.add_argument("--persist", action="store_true", help="install persistence")
+    mode_group.add_argument("--mass", action="store_true", help="mass mode")
+
+    parser.add_argument("-t", "--target", help="target host or port map")
+    parser.add_argument("--kernel", help="kernel id")
+    parser.add_argument("--offsets", help="path to offsets json")
+    parser.add_argument("--gadget-bin", default="./source/gadget/usb2shell_gadget")
+    parser.add_argument("--udc", default="dummy_udc.0")
+    parser.add_argument("--retry", type=int, default=10)
+    parser.add_argument("--persist-mods", default="systemd,ssh_key")
+    parser.add_argument("--lhost")
+    parser.add_argument("--lport", type=int)
+    parser.add_argument("--stealth-mods", default="log_wipe,artifact_cleanup,dmesg_scrub,history_clean")
+    parser.add_argument("-o", "--output")
+    parser.add_argument("-v", "--verbose", action="store_true")
+    parser.add_argument("-q", "--quiet", action="store_true")
+    parser.add_argument("-h", "--help", action="help")
+    return parser.parse_args()
