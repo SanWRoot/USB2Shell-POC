@@ -204,4 +204,4 @@ Relevant directories: `persistence/` and `stealth/`.
 - [The Hacker News](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
 
 
-**This software is provided for **educational purposes and authorized security testing only**.
+**This software is provided for educational purposes and authorized security testing only**.
