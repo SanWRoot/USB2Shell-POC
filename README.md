@@ -17,7 +17,6 @@
   </p>
 </div>
 
-  <br><br>
   <h2 align="center">Linux Kernel — USB SCSI Command Duration Limits → Root Shell</h2>
 </div>
 
