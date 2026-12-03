@@ -202,6 +202,6 @@ Relevant directories: `persistence/` and `stealth/`.
 - [Drivesec S.r.l.: usb2shell](https://usb2shell.com/)
 - [The CyberGuru usb2shell](https://thecybersecguru.com/news/usb2shell-cve-2026-98232-linux-kernel-usb-root-exploit/)
 - [The Hacker News](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html)
-
+- [Usb2shell tc4dy CVE-2026-98232-PoC-Exploit](https://github.com/tc4dy/CVE-2026-98232-PoC-Exploit)
 
 **This software is provided for educational purposes and authorized security testing only**.
